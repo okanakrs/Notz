@@ -50,7 +50,11 @@ public class Nots : ContentPage
                     cmd.Parameters.AddWithValue("@uid", UserSession.id);
                     cmd.Parameters.AddWithValue("@text", noteEditor.Text);
                     cmd.Parameters.AddWithValue("@title", title.Text);
-
+                    if(noteEditor.Text is null)
+                        {
+                        await DisplayAlert("Hata", "Not boþ olamaz!", "Tamam");
+                        return;
+                    }
                     await cmd.ExecuteNonQueryAsync();
                 }
 

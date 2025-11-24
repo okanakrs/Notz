@@ -61,7 +61,7 @@ namespace Learn1.Pages
             
             newNoteBtn.Clicked += async (s, e) =>
             {
-                await DisplayAlert("Bilgi", UserSession.id.ToString(), "Tamam");
+                //await DisplayAlert("Bilgi", UserSession.id.ToString(), "Tamam");
                 await Navigation.PushAsync(new Nots());
             };
 
